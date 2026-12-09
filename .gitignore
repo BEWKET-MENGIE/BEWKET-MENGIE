@@ -1,0 +1,24 @@
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Sensitive files
+.env
+.env.local
+.env.*.local
+
+# Local development
+node_modules/
+dist/
+build/
