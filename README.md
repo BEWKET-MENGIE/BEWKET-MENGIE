@@ -1,158 +1,427 @@
-<!-- ============ HEADER BANNER ============ -->
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%20There!%20I'm%20Bewket%20%F0%9F%91%8B&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20Web%20%26%20Mobile%20Developer&descAlignY=62&descSize=18" width="100%" />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Full-Stack+Web+Developer+(Next.js+%26+NestJS);Building+Scalable+APIs+%26+Clean+Architectures;4th-Year+Software+Engineering+Student;Turning+Complex+Problems+into+Clean+Code" alt="Typing SVG" />
-  </a>
+<!-- ================= HEADER ================= -->
 
-  <br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Bewket%20Mengie&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL-STACK%20SOFTWARE%20ENGINEER%20%7C%20WEB%20%26%20MOBILE%20DEVELOPER&descAlignY=62&descSize=17" />
 
-  <img src="https://komarev.com/ghpvc/?username=BEWKET-MENGIE&label=Profile%20Views&color=00D9FF&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/BEWKET-MENGIE?label=Followers&style=flat-square&color=2c5364" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/BEWKET-MENGIE?label=Stars&style=flat-square&color=f59e0b" alt="Stars" />
+<!-- ================= TYPING ANIMATION ================= -->
+
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Full-Stack+Software+Engineer;Building+Scalable+Web+Applications;Next.js+%7C+NestJS+%7C+TypeScript;Mobile+Application+Developer;Turning+Ideas+Into+Real+Software+Solutions" alt="Typing SVG"/>
+</a>
+
+<br/><br/>
+
+<!-- ================= PROFILE BADGES ================= -->
+
+<a href="https://github.com/BEWKET-MENGIE">
+<img src="https://komarev.com/ghpvc/?username=BEWKET-MENGIE&label=PROFILE%20VIEWS&color=00D9FF&style=for-the-badge" alt="Profile Views"/>
+</a>
+<a href="https://github.com/BEWKET-MENGIE?tab=followers">
+<img src="https://img.shields.io/github/followers/BEWKET-MENGIE?label=FOLLOWERS&style=for-the-badge&color=203a43" alt="Followers"/>
+</a>
+<a href="https://github.com/BEWKET-MENGIE?tab=repositories">
+<img src="https://img.shields.io/github/stars/BEWKET-MENGIE?label=TOTAL%20STARS&style=for-the-badge&color=f59e0b" alt="Stars"/>
+</a>
+
+<br/><br/>
+
+<a href="mailto:mengiebewket@gmail.com">
+<img src="https://img.shields.io/badge/HIRE%20ME-Contact%20Me-00D9FF?style=for-the-badge&logo=handshake&logoColor=white" alt="Hire Me"/>
+</a>
+
+<a href="https://github.com/BEWKET-MENGIE?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-203a43?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
+</a>
+
 </div>
 
 ---
 
+<!-- ================= ABOUT ME ================= -->
+
 ## 👨‍💻 About Me
 
-I am a passionate **Full-Stack Software Engineer** and 4th-year Software Engineering student at **Injibara University**, specializing in building modern, scalable web, mobile, and desktop applications with clean modular architectures.
+Hello! I'm **Bewket Mengie**, a passionate Full-Stack Software Engineer and fourth-year Software Engineering student at **Injibara University, Ethiopia**.
 
-- 🔭 **Currently building:** A full-stack **Grades 9–12 School Management System**, an **Ethiopian Digital & Physical Book Store** with Chapa payment integration, and a **Job Application Tracker**
-- 🌱 **Focused on:** Full-stack TypeScript ecosystems (`Next.js`, `NestJS`, `Prisma`), relational/NoSQL database design, and Docker containerization
-- 🤝 **Open to:** Software Engineering internships, freelance full-stack projects, and open-source collaboration
-- 💬 **Ask me about:** React, Next.js, Node.js, NestJS, TypeScript, Prisma, PostgreSQL, MongoDB, or Java/JavaFX
-- 📍 **Location:** Injibara, Ethiopia 🇪🇹
+I specialize in building modern, scalable, secure, and user-friendly software applications using modern technologies and clean software architecture.
+
+My passion is transforming complex problems and innovative ideas into practical digital solutions.
+
+I focus on writing maintainable code, designing efficient databases, developing reliable backend systems, and creating exceptional user experiences.
+
+### 🎯 Professional Overview
+
+- 🎓 **Education:** Fourth-Year Software Engineering Student — Injibara University.
+- 💻 **Specialization:** Full-Stack Web & Mobile Development.
+- 🌐 **Frontend:** React, Next.js, TypeScript and Tailwind CSS.
+- ⚙️ **Backend:** Node.js, NestJS, Express.js and REST APIs.
+- 🗄️ **Database:** PostgreSQL, MySQL, MongoDB and Prisma ORM.
+- 📱 **Mobile:** React Native and Expo.
+- 🚀 **Deployment:** Vercel, Render and Docker.
+- 🤝 **Collaboration:** Git, GitHub, Pull Requests and Team Development.
+- 📍 **Location:** Ethiopia 🇪🇹
+
+### 🔭 Current Focus
+
+- 🎓 Developing a Grades 9–12 School Management System.
+- 📚 Building an Ethiopian digital and physical bookstore with Chapa payment integration.
+- 💼 Exploring job application tracking solutions.
+- 🌐 Improving my personal developer portfolio.
+- 🌱 Continuously learning modern software engineering practices.
+
+### 🤝 Professional Interests
+
+I'm interested in:
+
+- Software Engineering internships.
+- Junior Full-Stack Developer opportunities.
+- Freelance software development.
+- Open-source contributions.
+- Technical collaboration and innovative projects.
+
+**I believe great software starts with understanding real problems.**
 
 ---
 
-## ⚡ Tech Stack & Skills
+<!-- ================= TECH STACK ================= -->
 
-### 📂 Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,java,html,css&theme=dark" alt="Languages" />
-</p>
+## ⚡ Technical Skills & Technology Stack
 
-### 🎨 Frontend & Mobile
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,materialui,vite&theme=dark" alt="Frontend" />
-</p>
+### 💻 Programming Languages
 
-> **Also experienced with:** Shadcn UI, Framer Motion, React Native / Expo
+<div align="center">
 
-### 🧰 Backend & ORMs
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,prisma&theme=dark" alt="Backend" />
-</p>
+<img src="https://skillicons.dev/icons?i=ts,js,java,html,css&theme=dark" />
 
-> **Also experienced with:** Mongoose ODM, Nodemailer, JWT Authentication, Chapa & Stripe Payment Gateways, JavaFX / Java Swing
+</div>
 
-### 🗄️ Databases & Cloud Storage
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&theme=dark" alt="Databases" />
-</p>
+### 🎨 Frontend Development
 
-> **Cloud DB Platforms:** Neon (Serverless Postgres), MongoDB Atlas, Firestore
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,materialui,vite&theme=dark" />
+
+</div>
+
+**Additional:** Shadcn UI, Framer Motion, Responsive Design, React Native and Expo.
+
+### ⚙️ Backend Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,prisma&theme=dark" />
+
+</div>
+
+**Additional:** RESTful APIs, JWT Authentication, Better Auth, Nodemailer, Mongoose, Chapa and Stripe integrations.
+
+### 🗄️ Database & Cloud Storage
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&theme=dark" />
+
+</div>
+
+**Additional:** Neon, MongoDB Atlas and Firebase Firestore.
 
 ### 🛠️ Tools, DevOps & Deployment
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,postman,vscode,idea,figma,npm&theme=dark" alt="Tools" />
-</p>
 
-> **Deployment & Workflow:** Render, Docker Desktop, Git Feature-Branch & PR Workflows
+<div align="center">
 
-### 🧠 Architecture & Engineering Practices
-`RESTful APIs` • `MVC & Layered Architecture` • `JWT & Better Auth` • `Role-Based Access Control (RBAC)` • `Docker Containerization` • `Database Normalization` • `Responsive UI/UX` • `SEO & Structured Data` • `Clean Code`
+<img src="https://skillicons.dev/icons?i=git,github,docker,aws,vercel,postman,vscode,idea,figma,npm&theme=dark" />
+
+</div>
+
+**Additional:** Render, Docker Desktop, Git Bash and GitHub Actions.
+
+### 🧠 Software Engineering Knowledge
+
+| Area | Technologies & Practices |
+|---|---|
+| Architecture | MVC, Layered Architecture, Modular Architecture |
+| Backend | REST APIs, Authentication, Authorization, RBAC |
+| Database | Database Design, Normalization, ORM |
+| Security | JWT, Role-Based Access Control, Validation |
+| Development | Clean Code, Reusable Components, Type Safety |
+| Collaboration | Git, GitHub, Pull Requests, Team Workflows |
+| Deployment | Docker, Vercel, Render, Cloud Deployment |
+| UI/UX | Responsive Design, Accessibility, User Experience |
 
 ---
 
-## 🚀 What I Do
+<!-- ================= SERVICES ================= -->
+
+## 🚀 What I Can Build for You
+
+I develop practical digital solutions that help businesses, organizations and individuals improve their operations.
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3 align="center">🌐 Frontend</h3>
-      <ul>
-        <li>Modern React & Next.js (App Router) applications</li>
-        <li>Responsive, dark-themed UIs with Tailwind CSS & Shadcn UI</li>
-        <li>Smooth animations with Framer Motion</li>
-        <li>Cross-platform mobile apps with Expo</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">⚙️ Backend</h3>
-      <ul>
-        <li>Scalable REST APIs with NestJS & Express.js</li>
-        <li>Secure JWT, OAuth, and Better Auth flows</li>
-        <li>Payment integrations (Chapa & Stripe)</li>
-        <li>Desktop systems in Java & JavaFX (MVC/DAO)</li>
-      </ul>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">🗃️ Data & Cloud</h3>
-      <ul>
-        <li>Relational & NoSQL modeling (PostgreSQL, MySQL, MongoDB)</li>
-        <li>Type-safe queries with Prisma & Mongoose</li>
-        <li>Multi-container setups with Docker</li>
-        <li>Cloud deployment on Vercel, Render & AWS</li>
-      </ul>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Web Development
+
+- Modern React and Next.js applications.
+- Responsive websites.
+- Admin dashboards.
+- E-commerce platforms.
+- Business management systems.
+- SEO-friendly web applications.
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Backend Development
+
+- Scalable REST APIs.
+- NestJS and Express applications.
+- Authentication and authorization.
+- Database architecture.
+- Payment gateway integrations.
+- API security and validation.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📱 Mobile Development
+
+- React Native applications.
+- Expo-based mobile solutions.
+- API integration.
+- Authentication systems.
+- Cross-platform user interfaces.
+
+</td>
+<td width="50%" valign="top">
+
+### 🗄️ Database & Deployment
+
+- PostgreSQL, MySQL and MongoDB.
+- Prisma ORM.
+- Database migrations.
+- Docker containerization.
+- Cloud application deployment.
+- Application configuration.
+
+</td>
+</tr>
 </table>
 
 ---
 
-## 📌 Featured Projects
+<!-- ================= FEATURED PROJECTS ================= -->
 
-| Project | Description | Tech Stack | Repository |
-| :--- | :--- | :--- | :---: |
-| **🎓 School Management System** | Full-stack Grades 9–12 academic management platform with RBAC, grading, and student/teacher workflows. | `Next.js` `NestJS` `Prisma` `PostgreSQL` `Docker` | [GitHub](https://github.com/BEWKET-MENGIE) |
-| **📚 Book Market & Store** | Full-stack digital & physical bookstore supporting ETB currency and Chapa payment integration. | `React` `Vite` `Node.js` `Prisma` `PostgreSQL` `Chapa` | [GitHub](https://github.com/BEWKET-MENGIE/book-market) |
-| **💼 Job Application Tracker** | Full-stack career tracker featuring interactive Kanban boards and detailed table views. | `Next.js` `TypeScript` `Tailwind` `Shadcn UI` `MongoDB` | [GitHub](https://github.com/BEWKET-MENGIE/job-tracking) |
-| **🌐 Developer Portfolio** | Personal full-stack portfolio with custom dark UI, Framer Motion, and Nodemailer contact API. | `Next.js 16` `React 19` `Tailwind v4` `NestJS` `PostgreSQL` | [GitHub](https://github.com/BEWKET-MENGIE/my_portfolio) |
-| **🛒 Amazon E-Commerce Clone** | Full-stack e-commerce web app with Firebase Auth, cart management, and Stripe checkout. | `React` `Vite` `Node.js` `Express` `Firebase` `Stripe` | [GitHub](https://github.com/BEWKET-MENGIE/amazone_clone) |
+## 🚀 Featured Projects
+
+I enjoy building software that solves practical problems. Here are some of my development projects.
+
+### 🎓 01. School Management System
+
+**A digital academic management platform for Ethiopian secondary schools.**
+
+A Grades 9–12 school management solution designed to improve academic administration and institutional workflows.
+
+**Core modules:**
+- Student and teacher management.
+- Grades, sections and subjects.
+- Authentication and role-based access control.
+- Academic records and reporting.
+- Modular backend architecture.
+
+**Tech Stack:**
+
+`Next.js` `TypeScript` `NestJS` `Prisma` `PostgreSQL`
+
+[Explore GitHub Repositories →](https://github.com/BEWKET-MENGIE?tab=repositories)
+
+### 📚 02. Evangadi Book Market
+
+**A digital and physical bookstore platform.**
+
+An online bookstore designed to provide customers with access to books, organized categories, shopping and payment workflows.
+
+**Core modules:**
+- Book catalog and categories.
+- Customer authentication.
+- Shopping cart and checkout.
+- Order management.
+- Chapa payment integration.
+
+**Tech Stack:**
+
+`React` `Vite` `Node.js` `Express` `TypeScript` `Prisma` `PostgreSQL` `Chapa`
+
+[View Repository →](https://github.com/BEWKET-MENGIE/book-market)
+
+### 💼 03. Job Application Tracker
+
+**A platform concept for organizing career opportunities.**
+
+A project exploring job application organization and career progress tracking.
+
+**Core modules:**
+- Application tracking.
+- Kanban-style workflow.
+- Interactive data views.
+- Career progress management.
+
+**Tech Stack:**
+
+`Next.js` `TypeScript` `Tailwind CSS` `Shadcn UI` `MongoDB`
+
+[View Repository →](https://github.com/BEWKET-MENGIE/job-tracking)
+
+### 🌐 04. Personal Developer Portfolio
+
+**My professional online presence.**
+
+A personal portfolio designed to showcase my technical skills, projects and professional identity.
+
+**Core modules:**
+- Responsive interface.
+- Dark and light themes.
+- Multilingual interface.
+- Contact functionality.
+- SEO and structured metadata.
+- Backend analytics.
+
+**Tech Stack:**
+
+`Next.js` `TypeScript` `Tailwind CSS` `NestJS` `Prisma` `PostgreSQL`
+
+[View Repository →](https://github.com/BEWKET-MENGIE/my_portfolio)
+
+### 🛒 05. Amazon E-Commerce Clone
+
+**An e-commerce learning project inspired by online shopping platforms.**
+
+**Core modules:**
+- Product browsing.
+- Customer authentication.
+- Shopping cart.
+- Checkout workflow.
+
+**Tech Stack:**
+
+`React` `Vite` `Node.js` `Express` `Firebase` `Stripe`
+
+[View Repository →](https://github.com/BEWKET-MENGIE/amazone_clone)
 
 ---
 
-## 📈 GitHub Analytics
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=BEWKET-MENGIE&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BEWKET-MENGIE&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BEWKET-MENGIE&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-profile-trophy.vercel.app/?username=BEWKET-MENGIE&theme=tokyonight&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=BEWKET-MENGIE&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BEWKET-MENGIE&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=BEWKET-MENGIE&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+<br/><br/>
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BEWKET-MENGIE&theme=tokyonight" alt="GitHub Profile Summary"/>
+
 </div>
 
 ---
 
-## 📬 Let's Connect
+<!-- ================= TROPHIES ================= -->
+
+## 🏆 GitHub Achievements
 
 <div align="center">
-  <a href="mailto:mengiebewket@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mengiebewket%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://t.me/BEWKET1500671">
-    <img src="https://img.shields.io/badge/Telegram-%40BEWKET1500671-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="https://www.facebook.com/bewket27dev">
-    <img src="https://img.shields.io/badge/Facebook-bewket27dev-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://www.instagram.com/bewket.sr">
-    <img src="https://img.shields.io/badge/Instagram-%40bewket.sr-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="tel:+251918410399">
-    <img src="https://img.shields.io/badge/Phone-+251%20918%20410%20399-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
-  </a>
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=BEWKET-MENGIE&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies"/>
+
 </div>
 
-<br/>
+---
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+## 🐍 Contribution Activity
 
 <div align="center">
-  <i>💡 "First, solve the problem. Then, write the code."</i>
-  <br/><br/>
-  ⭐ <b>If you find my repositories helpful, consider giving them a star!</b> ⭐
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+
+<img src="https://raw.githubusercontent.com/BEWKET-MENGIE/BEWKET-MENGIE/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 📬 Let's Connect & Work Together
+
+I'm always open to meaningful conversations, software engineering opportunities, technical collaboration and building useful digital products.
+
+<div align="center">
+
+<a href="mailto:mengiebewket@gmail.com">
+<img src="https://img.shields.io/badge/Email-Let's%20Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<a href="https://t.me/BEWKET1500671">
+<img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
+</a>
+
+<a href="https://www.facebook.com/bewket27dev">
+<img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
+</a>
+
+<a href="https://www.instagram.com/bewket.sr">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+
+<a href="https://github.com/BEWKET-MENGIE">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<!-- Replace this URL with your actual LinkedIn profile -->
+
+<a href="YOUR_LINKEDIN_PROFILE_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+</div>
+
+### 💼 Available for Professional Opportunities
+
+Are you a recruiter, startup founder, business owner or developer looking for a software engineering collaborator?
+
+Let's discuss your ideas and build something meaningful.
+
+**Email:** mengiebewket@gmail.com
+
+**Telegram:** @BEWKET1500671
+
+**Location:** Ethiopia 🇪🇹
+
+<!-- Optional CV download: add your PDF to assets/Bewket-Mengie-Resume.pdf -->
+
+[📄 Download My Resume](assets/Bewket-Mengie-Resume.pdf)
+
+---
+
+<div align="center">
+
+### 💡 "First, solve the problem. Then, write the code."
+
+**Building Today. Innovating for Tomorrow.**
+
+⭐ If you find my work useful, consider giving my repositories a star!
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=130&section=footer" alt="Footer"/>
+
 </div>
